@@ -1,0 +1,15 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "uni-app",
+        "pageOrientation": "landscape"   // 关键：强制横屏
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationStyle": "custom",         // 隐藏导航栏
+    "backgroundColor": "#000"
+  }
+}

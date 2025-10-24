@@ -1,0 +1,150 @@
+
+	/* ===== 布局框架 ===== */
+.panel[data-v-1cf27b2a] {
+		width: 100vw;
+		height: 100vh
+}
+.header[data-v-1cf27b2a] {
+		width: 100vw;
+		height: 10vh;
+		background: #196AB3
+}
+.body[data-v-1cf27b2a] {
+		width: 100vw;
+		height: 90vh;
+		background: #01BAF0
+}
+.main[data-v-1cf27b2a] {
+		width: 90vw;
+		height: 80vh;
+		background: #29C0DB;
+		position: absolute;
+		top: 15vh;
+		right: 5vw;
+		border-radius: 3vw;
+		border: .8vw solid #A1D4E4
+}
+
+	/* ===== 右侧 P 按钮 ===== */
+.right[data-v-1cf27b2a] {
+		width: 40vw;
+		position: absolute;
+		right: 2vw;
+		top: 3vh;
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: space-between;
+		align-content: flex-start;
+		gap: 4vh 2vw;
+		padding: 0.625rem;
+		box-sizing: border-box
+}
+.my-btn[data-v-1cf27b2a] {
+		width: 15vw;
+		height: 10vh;
+		font-size: 3vw;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		border-radius: 1vw;
+		background: #DAECEE
+}
+.my-btn.active[data-v-1cf27b2a] {
+		background: #ff9800;
+		color: #fff;
+}
+
+	/* ===== 左侧信息区 ===== */
+.left[data-v-1cf27b2a] {
+		width: 45vw;
+		height: 75vh;
+		box-sizing: border-box;
+		overflow-y: auto;
+		-webkit-overflow-scrolling: touch
+}
+.info-title[data-v-1cf27b2a] {
+		font-size: 3vw;
+		color: #000
+}
+.info-line[data-v-1cf27b2a] {
+		width: 100%;
+		height: 13%;
+		display: flex;
+		align-items: center;
+		position: relative
+}
+.key[data-v-1cf27b2a] {
+		width: 19%;
+		font-size: 2vw
+}
+.value-static[data-v-1cf27b2a] {
+		width: 35%;
+		font-size: 2vw
+}
+
+	/* ===== 投币/按钮 ===== */
+.input-coin-but[data-v-1cf27b2a] {
+		width: 13vw;
+		height: 8vh;
+		font-size: 3vw;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		border-radius: 1vw;
+		background: #C00000;
+		color: #fff
+}
+.start-input-coin-but[data-v-1cf27b2a] {
+		width: 10vw;
+		height: 6vh;
+		font-size: 3vw;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		border-radius: 1vw;
+		background: #C00000;
+		color: #fff
+}
+.willInputIconNum[data-v-1cf27b2a] {
+		width: 23vw;
+		height: 6vh;
+		font-size: 3vw;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		border-radius: 1vw;
+		background: #DAECEE
+}
+
+	/* ===== 下拉选择 ===== */
+.select-box[data-v-1cf27b2a] {
+		width: 35vw;
+		height: 6vh;
+		font-size: 2.5vw;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		border-radius: 1vw;
+		background: #DAECEE;
+		position: relative
+}
+.drop-list[data-v-1cf27b2a] {
+		position: absolute;
+		top: 80%;
+		left: 8vw;
+		width: 79%;
+		max-height: 30vh;
+		overflow-y: auto;
+		background: #DAECEE;
+		border: 1px solid #ccc;
+		border-radius: 1vw;
+		z-index: 999
+}
+.drop-item[data-v-1cf27b2a] {
+		padding: 2vh 2vw;
+		font-size: 2.3vw;
+		border-bottom: 1px solid #eee
+}
+.drop-item[data-v-1cf27b2a]:last-child {
+		border: none
+}
